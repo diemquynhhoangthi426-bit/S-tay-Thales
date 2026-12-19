@@ -1,0 +1,6 @@
+{
+  "name": "MathBook 8 – Khám phá định lí Thalès",
+  "description": "Sổ tay học tập Toán 8 tương tác về Bài 15: Định lí Thalès trong tam giác (Kết nối tri thức với cuộc sống) với hình học động, bài tập gợi ý 3 cấp độ và kiểm tra tự chấm điểm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
